@@ -1,0 +1,307 @@
+/* ===================== GENERAL RESET ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'DM Sans', sans-serif;
+}
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+  scroll-behavior: smooth;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+section {
+  padding: 80px 0;
+}
+
+/* ===================== NAVBAR ===================== */
+nav {
+  background: #020617;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+.navbar b {
+  color: #60a5fa;
+  font-size: 20px;
+}
+.menu a {
+  margin-left: 18px;
+  font-weight: 600;
+  color: #fff;
+  transition: 0.3s;
+}
+.menu a:hover {
+  color: #22c55e;
+}
+.btn-cv {
+  background: #22c55e;
+  color: #020617;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn-cv:hover {
+  background: #16a34a;
+  color: #fff;
+}
+.hamburger {
+  display: none;
+  font-size: 28px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* ===================== HERO ===================== */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  background: url('../assets/images/bf2.jpg') no-repeat center center/cover;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.6);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  max-width: 700px;
+}
+.hero-content h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+.hero-content p {
+  margin-top: 15px;
+  font-size: 17px;
+}
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #22c55e;
+  color: #022c22;
+  padding: 10px 26px;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #16a34a;
+  color: #fff;
+}
+
+/* ===================== CARDS ===================== */
+.card {
+  background: #020617;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  transition: 0.4s;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* ===================== GRID ===================== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* ===================== SECTION TITLES ===================== */
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 30px;
+  color: #60a5fa;
+}
+
+/* ===================== TIMELINE CARDS ===================== */
+.timeline .card {
+  border-left: 4px solid #6366f1;
+  padding-left: 15px;
+}
+
+/* ===================== PROJECTS ===================== */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+.project-card {
+  background: rgba(2, 6, 23, 0.7);
+  padding: 25px;
+  border-radius: 16px;
+  text-align: center;
+  transition: 0.4s;
+  position: relative;
+}
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+.project-card h3 {
+  margin: 15px 0 10px;
+  font-size: 20px;
+  color: #60a5fa;
+}
+.project-card p {
+  font-size: 15px;
+  color: #e5e7eb;
+  margin-bottom: 5px;
+}
+.project-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: #22c55e;
+}
+
+/* ===================== PROFESSIONAL QUALIFICATIONS ===================== */
+#qualifications {
+  background: #0f172a;
+  padding: 80px 0;
+}
+.qual-card {
+  background: rgba(2, 6, 23, 0.85);
+  padding: 25px;
+  border-radius: 16px;
+  transition: 0.4s;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  position: relative;
+}
+.qual-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+.qual-card .icon {
+  font-size: 36px;
+  color: #22c55e;
+  margin-bottom: 12px;
+  display: block;
+}
+.qual-card h4 {
+  font-size: 18px;
+  color: #60a5fa;
+  margin-bottom: 12px;
+}
+.qual-card ul {
+  list-style: none;
+  padding-left: 0;
+  font-size: 14px;
+  color: #e5e7eb;
+  margin-bottom: 10px;
+}
+.qual-card ul li {
+  margin-bottom: 6px;
+}
+.qual-card p {
+  font-size: 14px;
+  color: #e5e7eb;
+  margin-top: 8px;
+}
+
+/* ===================== CONTACT ===================== */
+.contact-box {
+  text-align: center;
+  max-width: 500px;
+  margin: auto;
+}
+.contact-box p {
+  margin-bottom: 15px;
+}
+.contact-box a {
+  color: #22c55e;
+  transition: 0.3s;
+}
+.contact-box a:hover {
+  color: #16a34a;
+}
+
+/* ===================== FOOTER ===================== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+  color: #94a3b8;
+}
+
+/* ===================== BACK-TO-TOP BUTTON ===================== */
+#topBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 50%;
+  background: #22c55e;
+  color: #fff;
+  cursor: pointer;
+  display: none;
+  z-index: 1000;
+}
+
+/* ===================== REVEAL ANIMATION ===================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s;
+}
+.reveal.active {
+  opacity: 1;
+  transform: none;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+  .menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 220px;
+    background: #020617;
+    padding: 20px;
+    z-index: 1000;
+  }
+  .menu.active {
+    display: flex;
+  }
+  .menu a {
+    margin: 10px 0;
+  }
+  .hero-content h1 {
+    font-size: 28px;
+  }
+  .hero-content p {
+    font-size: 15px;
+  }
+}
